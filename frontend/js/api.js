@@ -1,5 +1,4 @@
-
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://briefready-api-lppd.onrender.com";
 
 const API = {
 
@@ -31,7 +30,7 @@ const API = {
         } catch (error) {
             if (error instanceof TypeError) {
                 throw new Error(
-                    "Cannot connect to BriefReady backend. Make sure FastAPI is running."
+                    "Cannot connect to BriefReady backend. Please try again."
                 );
             }
 
